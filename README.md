@@ -1,4 +1,4 @@
-# AI Startup
+# ReplyRate
 
 The working company behind **ReplyRate** (working name, availability unchecked): a tool that shows job seekers which employers actually reply, so they know where to spend their next application.
 
@@ -31,11 +31,6 @@ Open [`prototype/replyrate-ui/index.html`](prototype/replyrate-ui/index.html) in
 | [`ops/`](ops/README.md) | Mirror to the Windows folder. The only running automation. |
 | [`archive/`](archive/README.md) | The retired AI media stack, restorable |
 | `CLAUDE.md` | Working rules for Claude Code on this repo |
-
-## Where the files live
-
-- **Live project (edit here):** `\\wsl.localhost\Ubuntu\root\ai-startup`
-- **Windows mirror (view here):** `C:\Users\goenk\Downloads\AI Startup`, refreshed every minute. Changes made there get overwritten.
 
 ## Ground rules
 
